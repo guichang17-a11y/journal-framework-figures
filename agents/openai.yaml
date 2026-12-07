@@ -1,0 +1,4 @@
+interface:
+  display_name: "Journal 框架图绘制"
+  short_description: "绘制学术论文模型、算法和技术路线图，保留论文式布局与原生可编辑图元"
+  default_prompt: "用 $journal-framework-figures 根据这份论文的模型和算法绘制框架图，并提供可编辑 PowerPoint 与高清图。"
